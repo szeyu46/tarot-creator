@@ -1,0 +1,45 @@
+{
+  "date": "YYYY-MM-DD",
+  "title": "",
+  "reading_title": "",
+  "post_body": "",
+  "tags": [],
+  "pinned_comment": "",
+  "draw_file": "抽牌记录.json",
+  "topic_notes": "",
+  "groups": [
+    {
+      "id": "壹",
+      "name": "",
+      "image": "01.png",
+      "cards": [],
+      "objective": [],
+      "subjective": [],
+      "interpretation": [],
+      "closing": "",
+      "analysis": ""
+    },
+    {
+      "id": "贰",
+      "name": "",
+      "image": "02.png",
+      "cards": [],
+      "objective": [],
+      "subjective": [],
+      "interpretation": [],
+      "closing": "",
+      "analysis": ""
+    },
+    {
+      "id": "叁",
+      "name": "",
+      "image": "03.png",
+      "cards": [],
+      "objective": [],
+      "subjective": [],
+      "interpretation": [],
+      "closing": "",
+      "analysis": ""
+    }
+  ]
+}
